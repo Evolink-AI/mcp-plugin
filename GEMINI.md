@@ -106,3 +106,7 @@ total would be exceeded, a decision is the user's, the finished ad needs a
 new attempt, or a delivered draft may be converted (each conversion is quoted
 and confirmed on its own). If `get_media_workflow` is not listed, the
 connection is not signed in or the workflow is not available yet.
+
+## Ad Refresh
+
+When the user wants to preserve their own ad's footage and replace the opening, follow the [Ad Refresh skill](skills/evolink-ad-refresh/SKILL.md).
