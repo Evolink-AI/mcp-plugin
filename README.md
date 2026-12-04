@@ -125,7 +125,7 @@ openclaw mcp add evolink --url https://mcp.evolink.ai/mcp --transport streamable
 npx skills add Evolink-AI/mcp-plugin
 ```
 
-This installs the `evolink-mcp` and `evolink-ad-rebuild` skills for agents that support skills. Add the MCP server in your client as shown above; the skills alone cannot generate anything.
+This installs the `evolink-mcp`, `evolink-ad-rebuild` and [Ad Refresh](skills/evolink-ad-refresh/SKILL.md) skills for agents that support skills. Add the MCP server in your client as shown above; the skills alone cannot generate anything.
 
 ### Upgrading from `evolink-media`
 
@@ -151,6 +151,8 @@ Install the new skill first and check that `evolink-mcp` appears in your agent. 
 | `upload_file` | Store a public link or a file under 1 MB on EvoLink and get a link for generation | Free |
 | `prepare_upload` | Get a one-time upload URL for a local file up to 95 MB | Free |
 | `get_upload` | Check a one-time upload and get the file link | Free |
+| `ad_refresh_quote`, `ad_refresh_status`, `ad_refresh_result` | Estimate a refresh of your own ad, check progress or get each finished MP4 | Free |
+| `ad_refresh_generate`, `ad_refresh_resume` | Start after approving the estimate, or continue an eligible paused project | Actual usage |
 | `get_media_workflow` | Signed-in connections: step-by-step rules for an EvoLink workflow, and one estimated total for the whole run | Free |
 | `analyze_video` | Signed-in connections: read a video for a workflow step (shot breakdown, sound, or a check against the target) | By tokens, usually under 2 credits |
 | `get_video_analysis` | Collect a video read that was still running | Free |
