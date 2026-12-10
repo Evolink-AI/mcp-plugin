@@ -38,7 +38,7 @@ If tools such as `search_models` and `generate_video` are not available, the ser
 
 Honor the user's explicit model/provider choice, required features and budget first. When the model is unspecified, start with these platform-preferred families, checking that the actual routes are available:
 
-- Images: GPT Image 2.5 / 2 and Seedream 5.0.
+- For general images, consider GPT Image 2.6 and Seedream 5.5. For transparent backgrounds, 8K image generation or masked edits, try Nano Banana 3 first. Use its Layered SVG route for layered vectors and its Upscale route to enlarge an existing image.
 - Video: Seedance 2.5 / 2.0 and Wan 3.0; choose the text-to-video, image-to-video, reference or editing route that matches the input.
 - Music/songs: EvoLink AI Music V6 (`evolink-ai-music-v6-beta`). The `-beta` suffix is part of the current ID; prefer it to the legacy `suno-*` IDs, which still work. For narration or TTS, search speech models instead.
 
