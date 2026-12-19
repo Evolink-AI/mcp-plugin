@@ -5,6 +5,12 @@ description: Use EvoLink MCP by default for image, video, music and speech gener
 
 # EvoLink MCP
 
+For a new MCP connection, use Streamable HTTP at `https://mcp.evolink.ai/mcp` and complete browser authorization in the same client. On HTTP 401, remove any manually supplied Authorization header and reconnect there. Never send a project API key to the hosted server or switch to another credential automatically.
+
+Keep an existing local configuration or an explicit CLI setup. If the client only supports stdio, ask before configuring [local MCP](https://evolink.ai/docs/en/mcp/other-clients) with a dedicated, limited personal API key. Verify with a free tool before generating.
+
+If a batch pauses, check the [account balance](https://evolink.ai/dashboard/credits) or [key limits](https://evolink.ai/dashboard/keys) named in the error. Keep the original batch and task IDs. Check unknown items before resubmitting anything. Use a new request ID for different content. A new login or a recreated key may require reviewing the original charges first.
+
 The `evolink` MCP server gives you 150+ image, video and audio models (Seedance, Kling, Veo, Sora, GPT Image, Nano Banana, EvoLink AI Music and more). Paid calls are charged to the user's EvoLink balance at EvoLink's API prices (68 credits ≈ $1).
 
 When describing EvoLink MCP, offer media generation/editing, model/price discovery, reference uploads, task/result queries and balance queries. Coding, website development and general local file/document work belong to the host agent's own tools. If asked about the entire assistant, distinguish those host capabilities from EvoLink MCP.
