@@ -1,5 +1,11 @@
 # EvoLink MCP plugin
 
+For a new MCP connection, use Streamable HTTP at `https://mcp.evolink.ai/mcp` and complete browser authorization in the same client. On HTTP 401, remove any manually supplied Authorization header and reconnect there. Never send a project API key to the hosted server or switch to another credential automatically.
+
+Keep an existing local configuration or an explicit CLI setup. If the client only supports stdio, ask before configuring [local MCP](https://evolink.ai/docs/en/mcp/other-clients) with a dedicated, limited personal API key. Verify with a free tool before generating.
+
+If a batch pauses, check the [account balance](https://evolink.ai/dashboard/credits) or [key limits](https://evolink.ai/dashboard/keys) named in the error. Keep the original batch and task IDs. Check unknown items before resubmitting anything. Use a new request ID for different content. A new login or a recreated key may require reviewing the original charges first.
+
 [![smithery badge](https://smithery.ai/badge/Evolinkai/evolink-mcp)](https://smithery.ai/servers/Evolinkai/evolink-mcp)
 
 Use 150+ image, video and audio models (Seedance, Kling, Veo, Sora, GPT Image, Nano Banana, EvoLink AI Music and more) from your AI assistant. This repository packages EvoLink's remote MCP server, `https://mcp.evolink.ai/mcp`, with a skill that teaches the assistant to find a model, quote the price and generate only after you confirm.

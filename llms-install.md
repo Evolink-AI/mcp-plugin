@@ -1,5 +1,11 @@
 # EvoLink remote MCP setup for Cline and Careti
 
+For a new MCP connection, use Streamable HTTP at `https://mcp.evolink.ai/mcp` and complete browser authorization in the same client. On HTTP 401, remove any manually supplied Authorization header and reconnect there. Never send a project API key to the hosted server or switch to another credential automatically.
+
+Keep an existing local configuration or an explicit CLI setup. If the client only supports stdio, ask before configuring [local MCP](https://evolink.ai/docs/en/mcp/other-clients) with a dedicated, limited personal API key. Verify with a free tool before generating.
+
+If a batch pauses, check the [account balance](https://evolink.ai/dashboard/credits) or [key limits](https://evolink.ai/dashboard/keys) named in the error. Keep the original batch and task IDs. Check unknown items before resubmitting anything. Use a new request ID for different content. A new login or a recreated key may require reviewing the original charges first.
+
 Native remote setup guide. Verify browser authorization and an actual free tool call in your own client before generating media. This guide does not itself certify marketplace approval or compatibility with every client release.
 
 EvoLink hosts a remote MCP server at `https://mcp.evolink.ai/mcp`. This repository contains public client configuration and a companion skill, rather than the hosted server implementation. No server build, local EvoLink package, API key, or shared credential is needed for this remote configuration.
